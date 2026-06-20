@@ -456,7 +456,7 @@ langchain-core==1.2.28
 langdetect==1.0.9
     # via unstructured
 langfuse==3.10.0
-langsmith==0.7.32
+langsmith==0.8.18
     # via langchain-core
 lazy-imports==1.0.1
 litellm==1.81.6
