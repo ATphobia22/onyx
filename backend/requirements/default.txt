@@ -1120,7 +1120,7 @@ xxhash==3.6.0
     # via langsmith
 yarl==1.23.0
     # via aiohttp
-zeep==4.3.2
+zeep==4.3.3
     # via simple-salesforce
 zict==3.0.0
     # via distributed
