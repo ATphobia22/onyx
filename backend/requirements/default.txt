@@ -508,7 +508,7 @@ mcp==1.27.0
     #   fastmcp
 mdurl==0.1.2
     # via markdown-it-py
-mistune==3.2.0
+mistune==3.3.0
 more-itertools==10.8.0
     # via
     #   jaraco-classes
